@@ -1,0 +1,11 @@
+first import modules
+second load the model in moudule models
+third in loaded model inster the parameter named weights=modelname_weights.DEFAULT
+
+fourth : the model with pretrained knowladge will load
+
+fifth : modify the classfier head
+
+sixth: set the freeze backbone and unfreeze the classifier head
+
+sevent : check/ **verify**

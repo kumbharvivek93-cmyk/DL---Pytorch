@@ -9,3 +9,13 @@ fifth : modify the classfier head
 sixth: set the freeze backbone and unfreeze the classifier head
 
 sevent : check/ **verify**
+
+
+
+, NOTE: the images that we are passing to model are must be compatable with model that trained for such images , or we can retrive the format transform 
+form weights 
+
+format_trasform=weights.transforms()  
+
+
+
